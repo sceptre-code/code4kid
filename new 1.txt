@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>My School Profile</title>
+</head>
+<body>
+	<p>Hello I am Sceptre Folarin and I am a well  experienced schoole member. I am in rainbow primary leadership academy and my role is a school council</p>

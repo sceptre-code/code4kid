@@ -4,7 +4,7 @@
 </head>
 <body>
 	<p>My little Brother Is a very Good boy ( i hope ) He always gets himself in some type of mischeif and im the one going to save him!</p>
-	<img src="IMG_0019.jpeg" alt='Me And Enoch picture'/>
+	<img src="https://www.bing.com/images/search?view=detailV2&id=3644107C9C8B918D05C6CE1BF5B1543F5170DC29&thid=OIP.mJn2yiH_Pj6_WIrqK4fdDQHaE8&mediaurl=https%3a%2f%2fparade.com%2f.image%2fw_3840%2cq_auto%3agood%2cc_limit%2fMjEyMTg3NDMzMTA0NTgyMTUz%2fbrother-quotes.png&exph=800&expw=1200&q=brother+quotes&simid=608006163216993469&ck=20261526CD60B8E2DE89843AE2336F01&itb=0&FORM=IVCLIG" alt='Me And Enoch picture'/>
 	<h2>What I Like About My Brother</h2>
 	<ul>
 		<li>He Is Recomandative (Sometimes)</li>
@@ -21,7 +21,7 @@
 	<h3>see all of this in a video</h3>
 	<img src="https://tse2.mm.bing.net/th/id/OIP.O_zFjYBnuGtuRwQiGdW6wgAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt='Me And Enoch picture'/>
 	<img src="WIN_20260307_11_01_29_Pro" alt='Me And Enoch Video'/>
-	<input><div></div><div></div>
-	<textarea> NOTE: number= +44 0786 780 6884 </textarea><div></div><div></div>
-	<button style="background-color: blue; height: 50px; color: white"> Sumbit </button><div></div><div></div>
-	<a href="https://google.com" style="color: green; height: 50px">Visit Our Album! </a>
+	<input><div></div>
+	<textarea> NOTE: number= +44 0786 780 6884 </textarea><div></div>
+	<button style="background-color: yellow; height: 50px; color: white"> Sumbit </button><div></div>
+	<a href="https://google.com" style="color: blue; height: 50px">Visit Our Album! </a>
